@@ -108,11 +108,7 @@ I have two cats, Tangyuan and Jiaozi. If Easy Collage brings joy to your life, y
 
 ## Acknowledgements
 
-This project is based on and built upon the following open-source work:
-
-- [DDG0808/image](https://github.com/DDG0808/image) — the direct foundation of this project, an online collage tool built with Vue 3 + TypeScript.
-
-Thanks to the authors for their open-source contributions.
+This project is based on and built upon [DDG0808/image](https://github.com/DDG0808/image), an online collage tool built with Vue 3 + TypeScript. Thanks to the original author for the open-source contribution.
 
 ## License
 

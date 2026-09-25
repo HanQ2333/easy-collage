@@ -108,11 +108,7 @@ npm run format
 
 ## 致谢
 
-本项目基于以下开源项目参考与二次开发：
-
-- [DDG0808/image](https://github.com/DDG0808/image) —— 本项目的直接基础，基于 Vue 3 + TypeScript 的在线拼图实现。
-
-感谢以上作者的开源与分享。
+本项目基于 [DDG0808/image](https://github.com/DDG0808/image) 参考与二次开发。感谢原作者的开源与分享。
 
 ## License
 
