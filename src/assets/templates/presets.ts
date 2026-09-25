@@ -477,13 +477,13 @@ export const sevenImageTemplates: Template[] = [
     aspectRatio: '16:9',
     thumbnail: '',
     layout: [
-      { x: 0, y: 0, width: 50, height: 100, zIndex: 1 },
-      { x: 50, y: 0, width: 25, height: 50, zIndex: 1 },
-      { x: 75, y: 0, width: 25, height: 50, zIndex: 1 },
-      { x: 50, y: 50, width: 50, height: 50, zIndex: 1 },
-      { x: 0, y: 100, width: 25, height: 0, zIndex: 1 },
-      { x: 25, y: 100, width: 25, height: 0, zIndex: 1 },
-      { x: 50, y: 100, width: 50, height: 0, zIndex: 1 }
+      { x: 0, y: 0, width: 33.33, height: 33.33, zIndex: 1 },
+      { x: 33.33, y: 0, width: 33.33, height: 33.33, zIndex: 1 },
+      { x: 66.66, y: 0, width: 33.34, height: 33.33, zIndex: 1 },
+      { x: 0, y: 33.33, width: 33.33, height: 33.33, zIndex: 1 },
+      { x: 33.33, y: 33.33, width: 33.33, height: 33.33, zIndex: 1 },
+      { x: 66.66, y: 33.33, width: 33.34, height: 33.33, zIndex: 1 },
+      { x: 0, y: 66.66, width: 100, height: 33.34, zIndex: 1 }
     ]
   },
   {
@@ -547,14 +547,14 @@ export const eightImageTemplates: Template[] = [
     aspectRatio: '16:9',
     thumbnail: '',
     layout: [
-      { x: 0, y: 0, width: 40, height: 100, zIndex: 1 },
+      { x: 0, y: 0, width: 40, height: 50, zIndex: 1 },
+      { x: 0, y: 50, width: 40, height: 50, zIndex: 1 },
       { x: 40, y: 0, width: 20, height: 50, zIndex: 1 },
       { x: 60, y: 0, width: 20, height: 50, zIndex: 1 },
       { x: 80, y: 0, width: 20, height: 50, zIndex: 1 },
       { x: 40, y: 50, width: 20, height: 50, zIndex: 1 },
       { x: 60, y: 50, width: 20, height: 50, zIndex: 1 },
-      { x: 80, y: 50, width: 20, height: 50, zIndex: 1 },
-      { x: 40, y: 100, width: 60, height: 0, zIndex: 1 } // Placeholder for correct layout
+      { x: 80, y: 50, width: 20, height: 50, zIndex: 1 }
     ]
   }
 ]
