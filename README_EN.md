@@ -17,6 +17,8 @@
 
 Easy Collage is a **pure frontend, fully local** photo collage tool. Upload several photos, pick a template, tweak spacing and corner radius, and export a high-resolution result in one click — all inside your browser. Your photos never leave your device and are never uploaded to any server.
 
+<p align="center"><img src="assets/screenshot.jpg" alt="Easy Collage screenshot"></p>
+
 ## Why choose it?
 
 - 🔒 **No data collection**: no analytics, no tracking, no third-party reporting. Your photos and actions stay local, always.
