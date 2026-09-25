@@ -106,6 +106,14 @@ npm run format
 
 我养了两只猫，汤圆和饺子。如果你觉得简单拼图给你的生活带来了快乐，你可以喂它们 [罐头食品 🥩](https://ko-fi.com/gokuscraper)。
 
+## 致谢
+
+本项目基于以下开源项目参考与二次开发：
+
+- [DDG0808/image](https://github.com/DDG0808/image) —— 本项目的直接基础，基于 Vue 3 + TypeScript 的在线拼图实现。
+
+感谢以上作者的开源与分享。
+
 ## License
 
 本项目采用 [Apache License 2.0](LICENSE)。

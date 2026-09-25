@@ -106,6 +106,14 @@ Issues and pull requests are welcome.
 
 I have two cats, Tangyuan and Jiaozi. If Easy Collage brings joy to your life, you can feed them some [canned food 🥩](https://ko-fi.com/gokuscraper).
 
+## Acknowledgements
+
+This project is based on and built upon the following open-source work:
+
+- [DDG0808/image](https://github.com/DDG0808/image) — the direct foundation of this project, an online collage tool built with Vue 3 + TypeScript.
+
+Thanks to the authors for their open-source contributions.
+
 ## License
 
 Licensed under the [Apache License 2.0](LICENSE).
