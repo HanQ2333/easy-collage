@@ -143,13 +143,14 @@ function updateQuality(option: { format: ExportFormat, quality: number }) {
           <SunIcon v-if="isDark" class="w-6 h-6" />
           <MoonIcon v-else class="w-6 h-6" />
         </button>
-        <a
-          href="https://txc.qq.com/products/776962"
-          target="_blank"
-          rel="noopener noreferrer"
+        <button
+          type="button"
+          data-tally-open="BzqGaN"
+          data-tally-emoji-text="👋"
+          data-tally-emoji-animation="wave"
           class="px-3 py-1.5 rounded-full transition-colors text-sm font-bold bg-primary-500/90 text-gray-900 hover:bg-primary-600 dark:bg-primary-600 dark:text-gray-900 dark:hover:bg-primary-700 shadow-sm"
           title="反馈"
-        >反馈</a>
+        >反馈</button>
       </div>
     </header>
 
