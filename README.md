@@ -71,6 +71,9 @@ npm run dev
 4. **导出保存** —— 选格式（PNG / JPG）与分辨率，一键下载到本地。
 
 ```bash
+# 运行测试
+npm test
+
 # 类型检查
 npm run type-check
 

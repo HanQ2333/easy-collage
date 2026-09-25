@@ -71,6 +71,9 @@ Once started, follow the four guided steps:
 4. **Export** — pick the format (PNG / JPG) and resolution, then download in one click.
 
 ```bash
+# Run tests
+npm test
+
 # Type check
 npm run type-check
 
