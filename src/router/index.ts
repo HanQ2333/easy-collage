@@ -11,14 +11,6 @@ const router = createRouter({
       meta: {
         title: '简单拼图'
       }
-    },
-    {
-      path: '/about',
-      name: 'about',
-      component: () => import('../views/AboutView.vue'),
-      meta: {
-        title: '关于'
-      }
     }
   ],
 })
