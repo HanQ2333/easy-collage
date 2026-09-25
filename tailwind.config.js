@@ -1,3 +1,5 @@
+import headlessui from '@headlessui/tailwindcss'
+
 /** @type {import('tailwindcss').Config} */
 export default {
   darkMode: 'class',
@@ -165,6 +167,6 @@ export default {
     },
   },
   plugins: [
-    require('@headlessui/tailwindcss'),
+    headlessui,
   ],
 }

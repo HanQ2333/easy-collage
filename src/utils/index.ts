@@ -200,7 +200,7 @@ export const copyToClipboard = async (text: string): Promise<boolean> => {
 interface LogOptions {
   module: string
   level?: 'log' | 'warn' | 'error' | 'info'
-  data?: any
+  data?: unknown
   group?: boolean
 }
 
@@ -225,29 +225,29 @@ export const logger = {
   },
 
   // 快捷方法
-  log: (module: string, message: string, data?: any) => {
+  log: (module: string, message: string, data?: unknown) => {
     logger.create({ module, level: 'log', data: data ? `${message}:` : message })
     if (data) console.log(data)
   },
   
-  warn: (module: string, message: string, data?: any) => {
+  warn: (module: string, message: string, data?: unknown) => {
     logger.create({ module, level: 'warn', data: data ? `${message}:` : message })
     if (data) console.warn(data)
   },
   
-  error: (module: string, message: string, data?: any) => {
+  error: (module: string, message: string, data?: unknown) => {
     logger.create({ module, level: 'error', data: data ? `${message}:` : message })
     if (data) console.error(data)
   },
 
-  group: (module: string, title: string, data?: any) => {
+  group: (module: string, title: string, data?: unknown) => {
     const endGroup = logger.create({ module, group: true, data: `${title}${data ? ':' : ''}` })
     if (data) console.log(data)
     return endGroup
   },
 
   // 专门用于追踪异步操作
-  async: (module: string, operation: string, promise: Promise<any>) => {
+  async: <T>(module: string, operation: string, promise: Promise<T>): Promise<T> => {
     logger.log(module, `🔄 开始异步操作: ${operation}`)
     
     return promise

@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { ref, computed, onMounted, onBeforeUnmount } from 'vue'
+import type { ComponentPublicInstance } from 'vue'
 import { useTemplateStore } from '@/stores/template'
 import { useAppStore } from '@/stores/app'
 import TemplateItem from './TemplateItem.vue'
@@ -44,13 +45,13 @@ function onDocClick() {
   closeDropdown()
 }
 
-const setGroupRef = (el: any, count: number) => {
-  if (el) {
+const setGroupRef = (el: Element | ComponentPublicInstance | null, count: number) => {
+  if (el instanceof HTMLElement) {
     groupRefs.value.set(count, el)
   }
 }
 
-function selectTemplate(id: string, imageCount: number) {
+function selectTemplate(id: string) {
   templateStore.setTemplate(id)
   appStore.showSuccess('模板已应用', '新的布局已在画布上更新。')
   // 移动端：选择模板后自动关闭抽屉
@@ -180,7 +181,7 @@ onBeforeUnmount(() => {
             :key="template.id"
             :template="template"
             :is-selected="templateStore.currentTemplateId === template.id"
-            @select="selectTemplate(template.id, count)"
+            @select="selectTemplate(template.id)"
           />
         </div>
       </div>

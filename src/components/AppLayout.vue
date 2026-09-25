@@ -32,7 +32,7 @@ import { useCanvasStore } from '@/stores/canvas'
 import type { ExportFormat } from '@/types'
 import HelpModal from '@/components/Modals/HelpModal.vue'
 import AboutModal from '@/components/Modals/AboutModal.vue'
-import Logo from '@/components/Logo.vue'
+import AppLogo from '@/components/AppLogo.vue'
 
 const appStore = useAppStore()
 const canvasStore = useCanvasStore()
@@ -115,7 +115,7 @@ function updateQuality(option: { format: ExportFormat, quality: number }) {
     <!-- Header -->
     <header class="flex-shrink-0 w-full h-16 flex items-center justify-between px-6 bg-white dark:bg-gray-800/50 border-b border-gray-200 dark:border-gray-700/50 backdrop-blur-sm z-20">
       <div class="flex items-center gap-3">
-        <Logo class="h-11 w-11" />
+        <AppLogo class="h-11 w-11" />
         <div class="flex flex-col leading-tight">
           <h1 class="text-xl font-bold tracking-tight text-primary-500">简单拼图</h1>
           <p class="text-xs text-black/60 dark:text-gray-400">简单 · 开源 · 隐私</p>
