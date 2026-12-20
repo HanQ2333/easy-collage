@@ -1,0 +1,16 @@
+services:
+  life-four-cut:
+    image: ghcr.io/hanq2333/easy-collage:latest
+    container_name: life-four-cut
+    restart: unless-stopped
+    ports:
+      - "${APP_PORT:-8080}:80"
+    pull_policy: always
+    security_opt:
+      - no-new-privileges:true
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1/healthz"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
