@@ -131,7 +131,7 @@ docker-compose.yml                     Debian 部署示例
 - `workflow_dispatch`：在 Actions 页面手动触发；
 - pull request：跑检查但不推送镜像。
 
-镜像支持 `linux/amd64` 和 `linux/arm64`。第一次发布后，在仓库的 Packages 里把 GHCR 包设为 Public 即可免登录 `docker pull`。
+镜像支持 `linux/amd64` 和 `linux/arm64`。推送到 `main` 后，工作流还会拉取刚发布的镜像、启动 Nginx 容器，探测 `/healthz`、首页、`/classic` 路由和 CSP 响应头，确认容器真的可以运行。当前 GHCR 包可以直接匿名拉取。
 
 ## 来源、许可与改动说明
 
