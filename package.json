@@ -1,7 +1,9 @@
 {
-  "name": "puzzle-tool",
-  "version": "0.0.0",
+  "name": "life-four-cut",
+  "version": "1.0.0",
+  "description": "人生四格 · 6 寸双联书签：本地优先的四格照片排版与印刷导出工具",
   "private": true,
+  "license": "Apache-2.0",
   "type": "module",
   "engines": {
     "node": "^20.19.0 || >=22.12.0"
